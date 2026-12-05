@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homework 8 Form</title>
+</head>
+<body>
+  <form id="signup-form">
+    <div>
+      <label for="full-name">Full Name</label>
+      <input type="text" id="full-name" name="fullName">
+      <p id="name-error"></p>
+    </div>
+
+    <div>
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email">
+      <p id="email-error"></p>
+    </div>
+
+    <div>
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age">
+      <p id="age-error"></p>
+    </div>
+
+    <div>
+      <label for="role">Role</label>
+      <select id="role" name="role">
+        <option value="">Select a role</option>
+        <option value="student">Student</option>
+        <option value="developer">Developer</option>
+      </select>
+      <p id="role-error"></p>
+    </div>
+
+    <button type="submit">Submit</button>
+    <p id="form-status"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

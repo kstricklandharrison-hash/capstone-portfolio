@@ -3,21 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Me</title>
+  <title>About &amp; Contact | Kashay Strickland-Harrison</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-    </nav>
+  <header class="site-header">
+    <div class="nav-wrapper">
+      <a class="brand-link" href="index.html">Kashay Portfolio</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="about.html" aria-current="page">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>About Me</h1>
-    <p><p>I am taking Web Development and planning to include my class projects, front-end layout work, and contact details in my final portfolio. This draft is my starting point for gathering feedback and improving my design.</p>.</p>
+  <main class="container">
+    <section class="hero-card" aria-labelledby="about-heading">
+      <h1 id="about-heading">About Me</h1>
+      <p>
+        Hi, I&apos;m Kashay Strickland-Harrison, a student building this portfolio for my web development course. My favorite color is red, and I love nature&mdash;spending time outdoors and noticing how natural spaces are organized helps me keep my work clean, focused, and easy to follow.
+      </p>
+      <p>
+        Outside of coding, I&apos;m taking courses in Environmental Science and Ecological Living and Principles of Management, which shape how I think about systems, clarity, and real-world usefulness. In this portfolio, I&apos;m sharing what I&apos;ve built, continuing to improve my layouts and accessibility, and learning more with every project.
+      </p>
+      <p>
+        I am taking Web Development and planning to include my class projects, front-end layout work, and contact details in my final portfolio.
+      </p>
+      <p>
+  <strong>Contact:</strong> You can reach me at <a href="mailto:kstricklandharrison@my.campus.edu">kstricklandharrison@my.campus.edu</a> or connect with me through my <a href="https://github.com/kstricklandharrison-hash" target="_blank" rel="noopener noreferrer">GitHub profile</a>.
+</p>
+    </section>
   </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Kashay Strickland-Harrison</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>

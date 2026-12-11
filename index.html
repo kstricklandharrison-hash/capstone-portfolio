@@ -7,20 +7,32 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-    </nav>
+  <header class="site-header">
+    <div class="nav-wrapper">
+      <a class="brand-link" href="index.html">Kashay Portfolio</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>Hi, I'm Kashay</h1>
-    <p>I am a Web Development student building my capstone portfolio using HTML, CSS, and JavaScript. Right now I am practicing responsive layouts, accessibility, and interactive page features.</p>
-    <button id="msg-btn" type="button">Show Welcome Note</button>
-    <p id="msg-output"></p>
+  <main class="container">
+    <section class="hero-card" aria-labelledby="home-heading">
+      <h1 id="home-heading">Hi, I'm Kashay</h1>
+      <p>I am a Web Development student building my capstone portfolio using HTML, CSS, and JavaScript. Right now I am practicing responsive layouts, accessibility, and interactive page features.</p>
+      <button id="msg-btn" class="btn" type="button">Show Welcome Note</button>
+      <p id="msg-output" class="status-message"></p>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Kashay Strickland-Harrison</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
